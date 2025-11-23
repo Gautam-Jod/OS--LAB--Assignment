@@ -48,5 +48,3 @@ ps -el | grep defunct
 (run this in another terminal).
 
 These scripts are Linux-specific and won’t work in Windows CMD.
-
-Use Ctrl+C to stop long-running processes.
